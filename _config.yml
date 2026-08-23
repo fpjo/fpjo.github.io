@@ -3,7 +3,7 @@ site_theme               : "default"
 title                    : "曾子杉 | Zishan Zeng"
 title_separator          : "|"
 name                     : &name "曾子杉 | Zishan Zeng"
-description              : &description "南方科技大学计算机科学与技术本科生, 关注机器人视觉, 边缘端部署与多模态智能."
+description              : &description "南方科技大学计算机科学与技术本科生, 关注真实世界感知与 AI 系统中的可靠视觉, 多模态理解, 高效推理与边缘部署."
 url                      : "https://fpjo.github.io"
 baseurl                  : ""
 repository               : "fpjo/fpjo.github.io"
@@ -11,7 +11,7 @@ repository               : "fpjo/fpjo.github.io"
 author:
   avatar           : "https://avatars.githubusercontent.com/u/29922559?v=4"
   name             : "曾子杉 / Zishan Zeng"
-  bio              : "SUSTech CS undergraduate. Robotics vision, multimodal learning and efficient visual intelligence."
+  bio              : "SUSTech CS undergraduate. Real-world perception, multimodal AI, efficient inference and deployment."
   location         : "Shenzhen, China"
   employer         : "Southern University of Science and Technology"
   email            : "12310733@mail.sustech.edu.cn"
@@ -38,8 +38,8 @@ twitter:
 facebook:
   username               :
   app_id                 :
-og_image                 :
-og_description           :
+og_image                 : "favicon-512x512.png"
+og_description           : *description
 social:
   type                   : Person
   name                   : "Zishan Zeng"
@@ -117,7 +117,7 @@ defaults:
       type: pages
     values:
       layout: single
-      author_profile: true
+      author_profile: false
 
 sass:
   sass_dir: _sass

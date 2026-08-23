@@ -1,68 +1,171 @@
 ---
 title: "Research & Projects"
 permalink: /en/projects/
-author_profile: true
+author_profile: false
+wide: true
 lang: en
 translation_url: /projects/
 translation_label: 中文
-excerpt: "Multimodal retrieval, diffusion-model experiments, RoboMaster robotics vision, vision-language models, and Jetson deployment."
+seo_title: "Research and Projects"
+excerpt: "Project evidence, experimental results, and contribution boundaries across on-robot vision, multimodal retrieval, diffusion-model artifact analysis, and edge deployment."
 ---
 
-This page records my research training and engineering projects. For team research, it describes only my confirmed responsibilities in experimental implementation, evaluation, and analysis.
+<p class="project-intro">This page is organized around problems, work I performed, verifiable results, and failed hypotheses rather than a chronological activity list. Team-level results and my individual contributions are labeled separately.</p>
 
-## Research training
+<nav class="project-jump" aria-label="Project navigation">
+  <a href="#robomaster">RoboMaster vision</a>
+  <a href="#ralu">RALU artifact analysis</a>
+  <a href="#fashionam">FashionAM retrieval</a>
+  <a href="#course-projects">Course projects</a>
+</nav>
 
-<div class="resume-entry">
-  <h3>Experimental Study on Multi-turn Multimodal Fashion Image Retrieval</h3>
-  <p class="resume-entry__meta">Composed Image Retrieval / Multimodal Retrieval | Mar. 2026 - Present</p>
-  <ul>
-    <li>Contributing to experimental validation and performance analysis for multi-turn interactive image retrieval in realistic shopping scenarios, covering text-to-image, composed image retrieval, in-shop retrieval, and sketch-to-image tasks.</li>
-    <li>Participating in the FashionAM three-stage training and evaluation pipeline, including background-removed image alignment, fashion-caption alignment, MLLM + LoRA multi-turn query modeling, and multi-positive contrastive learning.</li>
-    <li>Analyzing R@K and mAP on DIM-Fashion and MT FashionIQ settings, with attention to multi-task, multi-turn-context, and intent-switching behavior.</li>
-    <li>Reproducing experiments and ablation studies to analyze the effects of training stages, alignment objectives, and MLLM backbones on retrieval performance.</li>
-  </ul>
-</div>
+<section class="project-case" id="robomaster">
+  <header class="project-case__header">
+    <div>
+      <span class="project-tag">Flagship engineering · Sep. 2023 - Aug. 2025</span>
+      <h2>RoboMaster auto-aim vision system</h2>
+    </div>
+    <span class="project-role">Vision member, later group lead</span>
+  </header>
 
-<div class="resume-entry">
-  <h3>Experimental Study on Diffusion Model Acceleration and Artifact Analysis</h3>
-  <p class="resume-entry__meta">Diffusion Model Acceleration | Sep. 2025 - Jan. 2026</p>
-  <ul>
-    <li>Participated in a RALU-based diffusion-model acceleration study on grid-like artifacts caused by staged latent upsampling in high-frequency image regions.</li>
-    <li>Implemented and evaluated FLUX.1-dev experiments with a Stage-3 VAE re-projection comparison pipeline, including VAE decoding, pixel-space upsampling, VAE encoding, patch-coordinate mapping, and re-noising settings.</li>
-    <li>Compared FID, CLIP, GenEval, CLIP-IQA, and inference latency on settings including cc12m and COCO2017 to examine quality-efficiency trade-offs.</li>
-    <li>Observed that VAE re-projection can reduce high-frequency grid artifacts, but introduces extra encoding-decoding cost and reduced sharpness, so it does not directly preserve the original acceleration advantage.</li>
-  </ul>
-</div>
+  <div class="project-summary-grid">
+    <div class="project-panel">
+      <h3>Problem</h3>
+      <p>Under Jetson Orin NX constraints, a robot must detect armor plates, estimate target state, and support real-time firing despite low light, fast target motion, and mechanical vibration.</p>
+    </div>
+    <div class="project-panel">
+      <h3>My work</h3>
+      <p>Handled model training and replacement, TensorRT FP16 and ROI optimization, camera-SDK adaptation, on-robot recording, EKF integration, and low-light diagnosis, and later led field maintenance for the vision group.</p>
+    </div>
+  </div>
 
-## Robotics vision and engineering projects
+  <div class="pipeline" aria-label="Robot vision pipeline">
+    <span class="pipeline-step">Camera and logging</span><span class="pipeline-arrow">→</span>
+    <span class="pipeline-step">Detection and 22-D output</span><span class="pipeline-arrow">→</span>
+    <span class="pipeline-step">TensorRT FP16 + ROI</span><span class="pipeline-arrow">→</span>
+    <span class="pipeline-step">State estimation and firing</span>
+  </div>
 
-<div class="resume-entry">
-  <h3>RoboMaster Robotics Competition / ARTINX Lab</h3>
-  <p class="resume-entry__meta">Vision Group Lead, Advisor | Sep. 2023 - Aug. 2025</p>
-  <ul>
-    <li>Led model training, inference deployment, and on-robot debugging for the robot vision system across hero, infantry, and sentry platforms.</li>
-    <li>Fine-tuned YOLO-series object detectors with PyTorch and deployed them to Jetson Orin NX via TensorRT for armor-plate detection and localization. Data augmentation and model replacement improved overall accuracy by about 15% below 20 Lux while maintaining typical latency within 10 ms.</li>
-    <li>Designed a periodic observation and timed-shooting algorithm for the outpost target, supporting stable hits on dynamic targets with average hit efficiency of about 90%.</li>
-    <li>Used Extended Kalman Filter-based target-motion observation and control-aware aiming-direction selection. Also contributed to a C++ Actor Framework visualization module and ArtinxHub maintenance.</li>
-  </ul>
-</div>
+  <div class="metric-grid">
+    <div class="metric-card"><strong>~150 FPS</strong><span>640×640 inference on Jetson Orin NX</span></div>
+    <div class="metric-card"><strong>+15%</strong><span>Relative mAP below 20 Lux</span></div>
+    <div class="metric-card"><strong>~90%</strong><span>Average outpost hit efficiency</span></div>
+    <div class="metric-card"><strong>3 platforms</strong><span>Hero, infantry, and sentry robots</span></div>
+  </div>
 
-<div class="resume-entry">
-  <h3>VLM Image Captioning and Component Analysis</h3>
-  <p class="resume-entry__meta">Computer Vision course project | Score: 110/110 | <a href="https://github.com/fpjo/LLaVA">GitHub</a></p>
-  <ul>
-    <li>Implemented an end-to-end LLaVA-style vision-language model with PyTorch and Transformers, integrating ViT/ResNet visual encoders with GPT-2/Qwen language models for image-captioning training and evaluation.</li>
-    <li>Built the training, inference, and evaluation pipeline on COCO, using BLEU and CIDEr for quantitative analysis.</li>
-    <li>Conducted ablations on the visual encoder, connector, and language model components. An attention connector improved CIDEr by more than 230% over an MLP connector in the experiment.</li>
-  </ul>
-</div>
+  <div class="project-details">
+    <div>
+      <h3>Key implementation</h3>
+      <ul>
+        <li>Replaced the YOLOv5 backbone with MobileNetV3 and designed a 22-dimensional output for armor geometry and class information; later evaluated YOLO11-Pose.</li>
+        <li>Used TensorRT FP16 and ROI cropping to reduce edge inference cost, with replayable on-robot logs for diagnosing failures observed in the field.</li>
+        <li>Debugged low-light distribution shift across data, camera, and model behavior instead of treating it as an isolated benchmark problem.</li>
+      </ul>
+    </div>
+    <div class="project-note">
+      <strong>Contribution boundary</strong>
+      <p>This was a team system. I contributed the vision implementation, optimization, and debugging described above; I do not present full-robot control, path planning, or team awards as individual work.</p>
+    </div>
+  </div>
+</section>
 
-<div class="resume-entry">
-  <h3>Face Recognition and Expression Interaction System on Jetson Nano</h3>
-  <p class="resume-entry__meta">Deep Learning course project | Score: 98/100</p>
-  <ul>
-    <li>Built a real-time face-detection, face-recognition, and expression-interaction system on a Jetson Nano 4GB board, achieving approximately 30 fps end-to-end.</li>
-    <li>Used RetinaFace-500MF with a MobileNet backbone for detection, MobileFaceNet@WebFace600K for recognition, and MobileNetV3 fine-tuned on FER2013 for expression recognition.</li>
-    <li>Applied TensorRT and Jetson ecosystem tools for edge inference optimization under limited compute and memory resources.</li>
-  </ul>
-</div>
+<section class="project-case" id="ralu">
+  <header class="project-case__header">
+    <div>
+      <span class="project-tag">Research training · Sep. 2025 - Jan. 2026</span>
+      <h2>Artifact analysis in diffusion-model acceleration</h2>
+    </div>
+    <span class="project-role">Experiment implementation, evaluation, analysis</span>
+  </header>
+
+  <div class="project-summary-grid">
+    <div class="project-panel">
+      <h3>Problem</h3>
+      <p>RALU accelerates high-resolution generation through staged latent upsampling, but creates grid-like artifacts in high-frequency regions. We tested whether VAE re-projection could reduce artifacts while retaining the speed benefit.</p>
+    </div>
+    <div class="project-panel">
+      <h3>My work</h3>
+      <p>Implemented a Stage-3 control in FLUX.1-dev with VAE decoding, pixel-space upsampling, VAE encoding, patch-coordinate mapping, and re-noising, then analyzed quality metrics and runtime.</p>
+    </div>
+  </div>
+
+  <div class="evidence-table-wrap">
+    <table class="evidence-table">
+      <thead><tr><th>Setting</th><th>FID ↓</th><th>CLIP-IQA ↑</th><th>Efficiency conclusion</th></tr></thead>
+      <tbody>
+        <tr><td>Original RALU</td><td>63.718</td><td>83.0934</td><td>Original acceleration path retained</td></tr>
+        <tr><td>VAE re-projection</td><td><strong>47.346</strong></td><td>80.6180</td><td>Encode-decode overhead largely erased the speed benefit</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="project-conclusion">
+    <span>Conclusion</span>
+    <p>VAE re-projection improved FID and visible grid artifacts, but reduced CLIP-IQA and added substantial encoding-decoding cost. It was a useful diagnostic control, not a deployable final acceleration method.</p>
+  </div>
+
+  <div class="project-note project-note--inline">
+    <strong>Contribution boundary</strong>
+    <p>I did not originate the core RALU method. My contribution was experimental implementation, evaluation, ablation, and analysis of the failed speed-quality hypothesis.</p>
+  </div>
+</section>
+
+<section class="project-case" id="fashionam">
+  <header class="project-case__header">
+    <div>
+      <span class="project-tag">Multimodal retrieval · Mar. 2026 - Jun. 2026</span>
+      <h2>FashionAM multi-turn multimodal fashion retrieval</h2>
+    </div>
+    <span class="project-role">Co-design and implementation, focused training/evaluation</span>
+  </header>
+
+  <div class="project-summary-grid">
+    <div class="project-panel">
+      <h3>Problem</h3>
+      <p>Real shopping dialogues span multiple turns and can switch intent. Single-turn composed image retrieval does not cover text-to-image, in-shop, and sketch-to-image needs in one system.</p>
+    </div>
+    <div class="project-panel">
+      <h3>My work</h3>
+      <p>Co-designed and implemented FashionAM with a teammate, trained and evaluated MT-Fashion, reproduced the Open-Flamingo baseline, and analyzed results across seven task settings.</p>
+    </div>
+  </div>
+
+  <div class="metric-grid metric-grid--three">
+    <div class="metric-card"><strong>26,748</strong><span>Project-level dialogue sessions</span></div>
+    <div class="metric-card"><strong>110,841</strong><span>Project-level dialogue turns</span></div>
+    <div class="metric-card"><strong>7</strong><span>Unified task types</span></div>
+  </div>
+
+  <div class="evidence-table-wrap">
+    <table class="evidence-table">
+      <thead><tr><th>Result owner</th><th>Setting</th><th>Avg R@5</th><th>Avg R@8 / comparison</th></tr></thead>
+      <tbody>
+        <tr><td>My reproduction</td><td>Open-Flamingo baseline</td><td>33.67</td><td>Avg R@8 39.77</td></tr>
+        <tr><td>Project-level</td><td>FashionAM</td><td><strong>51.01</strong></td><td>MAI: 44.93</td></tr>
+        <tr><td>Project-level</td><td>ASFR mAP</td><td><strong>54.67</strong></td><td>MAI: 50.93</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="project-note project-note--inline">
+    <strong>Contribution boundary</strong>
+    <p>Dataset construction was mainly handled by a senior student and another teammate. Dataset scale and final FashionAM metrics are project-level results; the Open-Flamingo baseline training and evaluation are my direct work.</p>
+  </div>
+</section>
+
+<section id="course-projects">
+  <h2>Reproducible course projects</h2>
+  <div class="portfolio-grid portfolio-grid--two">
+    <article class="portfolio-card">
+      <span class="project-tag">VLM · Course score 110/110</span>
+      <h3>LLaVA image captioning and component analysis</h3>
+      <p>Implemented the visual encoder, connector, and language-model training/evaluation pipeline end to end. An attention connector increased CIDEr from 0.0092 to 0.0308, about 235% over the MLP connector.</p>
+      <a class="card-link" href="https://github.com/fpjo/LLaVA">View GitHub repository →</a>
+    </article>
+    <article class="portfolio-card">
+      <span class="project-tag">Edge deployment · Course score 98/100</span>
+      <h3>Face and expression interaction on Jetson Nano</h3>
+      <p>Combined RetinaFace-500MF, MobileFaceNet, and MobileNetV3, then used TensorRT to reach approximately 30 FPS end to end on a Jetson Nano 4GB.</p>
+    </article>
+  </div>
+</section>

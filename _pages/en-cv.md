@@ -1,12 +1,23 @@
 ---
 title: "Curriculum Vitae"
 permalink: /en/cv/
-author_profile: true
+author_profile: false
+wide: true
 lang: en
 translation_url: /cv/
 translation_label: 中文
-excerpt: "Education, research training, projects, skills, and honors of Zishan Zeng."
+seo_title: "Curriculum Vitae"
+excerpt: "Education, research training, engineering projects, technical skills, and honors of Zishan Zeng."
 ---
+
+<div class="cv-heading">
+  <p>Zishan Zeng · Computer Science undergraduate at SUSTech · Shenzhen, China</p>
+  <div class="profile-actions no-print">
+    <button class="btn btn--outline" type="button" onclick="window.print()">Print / Save as PDF</button>
+    <a class="btn btn--quiet" href="mailto:12310733@mail.sustech.edu.cn">12310733@mail.sustech.edu.cn</a>
+    <a class="btn btn--quiet" href="https://github.com/fpjo">GitHub</a>
+  </div>
+</div>
 
 ## Education
 
@@ -14,56 +25,56 @@ excerpt: "Education, research training, projects, skills, and honors of Zishan Z
   <h3>Southern University of Science and Technology</h3>
   <p class="resume-entry__meta">B.Eng. candidate in Computer Science and Technology | Sep. 2023 - Present</p>
   <ul>
-    <li>GPA: 3.71/4.0. Major rank: 78/152, calculated from the cumulative GPA of students in the same cohort and major.</li>
-    <li>Selected coursework: Computer Vision 97 (A+), Artificial Intelligence 94 (A), Design and Analysis of Algorithms 94 (A), Information Retrieval 97 (A+).</li>
-    <li>English: CET-4 615, CET-6 515, IELTS 7.0 (Listening 6.5, Reading 8.5, Writing 6.0, Speaking 6.0).</li>
+    <li>GPA: 3.71/4.0. Major rank: 79/158, based on cumulative GPA among students in the same major and cohort.</li>
+    <li>Selected coursework: Computer Vision 98, Information Retrieval 97, Artificial Intelligence 94, Design and Analysis of Algorithms 94.</li>
+    <li>English: CET-4 615, CET-6 515, IELTS 7.0 (L 6.5, R 8.5, W 6.0, S 6.0).</li>
   </ul>
 </div>
 
 ## Research interests
 
-Robotics vision, real-time visual perception, edge visual-model deployment, vision-language models, multimodal retrieval, and efficient visual models. I hope to study efficient, robust, and deployable visual intelligence for real-world settings.
+Real-world perception and AI systems, including robotics vision, multimodal understanding and retrieval, efficient inference, edge deployment, and system reliability. I focus on measurable experiments, failure diagnosis, and validation on real systems under resource constraints.
 
-## Research training and project experience
+## Research training and engineering projects
 
-See the [Research &amp; Projects page](/en/projects/) for technical detail.
+See the [Research & Projects page](/en/projects/) for experimental conditions, metrics, and contribution boundaries.
 
 <div class="resume-entry">
-  <h3>Experimental Study on Multi-turn Multimodal Fashion Image Retrieval</h3>
-  <p class="resume-entry__meta">Composed Image Retrieval / Multimodal Retrieval | Mar. 2026 - Present</p>
-  <p>Contributing to FashionAM experimental validation, training evaluation, and ablation analysis across text-to-image, composed image retrieval, in-shop retrieval, and sketch-to-image tasks in multi-turn settings.</p>
+  <h3>FashionAM multi-turn multimodal fashion retrieval</h3>
+  <p class="resume-entry__meta">Co-design and implementation, MT-Fashion training/evaluation | Mar. 2026 - Jun. 2026</p>
+  <p>Co-designed and implemented the multi-turn retrieval framework, trained and evaluated MT-Fashion, and reproduced the Open-Flamingo baseline. The project covers 26,748 sessions, 110,841 turns, and seven task types; project-level FashionAM Avg R@5 is 51.01.</p>
 </div>
 
 <div class="resume-entry">
-  <h3>Experimental Study on Diffusion Model Acceleration and Artifact Analysis</h3>
-  <p class="resume-entry__meta">Diffusion Model Acceleration | Sep. 2025 - Jan. 2026</p>
-  <p>Implemented and analyzed FLUX.1-dev experiments comparing the effects of VAE re-projection on high-frequency artifacts, image quality, and inference efficiency.</p>
+  <h3>Diffusion-model acceleration and artifact analysis</h3>
+  <p class="resume-entry__meta">Experimental implementation, evaluation, and ablation | Sep. 2025 - Jan. 2026</p>
+  <p>Implemented a VAE re-projection control on FLUX.1-dev. FID improved from 63.718 to 47.346, but CLIP-IQA decreased from 83.0934 to 80.6180 and encode-decode overhead largely erased the acceleration benefit.</p>
 </div>
 
 <div class="resume-entry">
-  <h3>RoboMaster Robotics Competition / ARTINX Lab</h3>
-  <p class="resume-entry__meta">Vision Group Lead, Advisor | Sep. 2023 - Aug. 2025</p>
-  <p>Worked on model training, inference deployment, and on-robot debugging for hero, infantry, and sentry robot vision systems.</p>
+  <h3>RoboMaster auto-aim vision system / ARTINX Lab</h3>
+  <p class="resume-entry__meta">Vision member, later group lead | Sep. 2023 - Aug. 2025</p>
+  <p>Worked on model training, TensorRT FP16 and ROI inference, camera-SDK adaptation, on-robot logging, and EKF integration on Jetson Orin NX. Reached approximately 150 FPS at 640×640, improved relative mAP by 15% below 20 Lux, and supported about 90% average outpost hit efficiency.</p>
 </div>
 
 <div class="resume-entry">
-  <h3>VLM Image Captioning and Component Analysis</h3>
-  <p class="resume-entry__meta">Computer Vision course project | Score: 110/110</p>
-  <p>Built and evaluated a LLaVA-style vision-language model with PyTorch and Transformers, including component ablations.</p>
+  <h3>LLaVA image captioning and component analysis</h3>
+  <p class="resume-entry__meta">Computer Vision course project | Score 110/110 | <a href="https://github.com/fpjo/LLaVA">GitHub</a></p>
+  <p>Implemented LLaVA-style training, evaluation, and component ablations end to end. An attention connector increased CIDEr from 0.0092 to 0.0308.</p>
 </div>
 
 <div class="resume-entry">
-  <h3>Face Recognition and Expression Interaction System on Jetson Nano</h3>
-  <p class="resume-entry__meta">Deep Learning course project | Score: 98/100</p>
-  <p>Built a real-time face-detection, face-recognition, and expression-interaction system on a Jetson Nano 4GB board, achieving about 30 fps end-to-end.</p>
+  <h3>Face recognition and expression interaction on Jetson Nano</h3>
+  <p class="resume-entry__meta">Deep Learning course project | Score 98/100</p>
+  <p>Combined RetinaFace-500MF, MobileFaceNet, and MobileNetV3 on a Jetson Nano 4GB, using TensorRT to reach approximately 30 FPS end to end.</p>
 </div>
 
 ## Technical skills
 
-- Programming and engineering: C++, Python, Git, Linux/Windows project development.
+- Programming and engineering: C++, Python, Git, Linux/Windows, real-time system debugging.
 - Deep learning and multimodal learning: PyTorch, Transformers, MLLM, LoRA, contrastive learning, retrieval evaluation.
 - Vision and deployment: YOLO, RetinaFace, MobileFaceNet, MobileNetV3, TensorRT, Jetson Nano, Jetson Orin NX, ROS.
-- Systems and algorithms: C++ Actor Framework, Extended Kalman Filter, real-time vision-system debugging.
+- Systems and algorithms: C++ Actor Framework, Extended Kalman Filter, data logging, and experimental analysis.
 
 ## Honors and awards
 
@@ -73,3 +84,5 @@ See the [Research &amp; Projects page](/en/projects/) for technical detail.
 - Team First Prize, RoboMaster 2025 Southern Regional Competition, Jul. 2025.
 - Outstanding Student, Southern University of Science and Technology, Dec. 2024.
 - Third-Class Outstanding Student Scholarship, Southern University of Science and Technology, Dec. 2024.
+
+<p class="last-updated">Last updated: Aug. 2026.</p>
