@@ -28,6 +28,11 @@ excerpt: "Project evidence, experimental results, and contribution boundaries ac
     <span class="project-role">Vision member, later group lead</span>
   </header>
 
+  <div class="artifact-status" aria-label="Project evidence status">
+    <span><strong>Public artifact</strong> Team code is not published on this page</span>
+    <span><strong>Evidence shown</strong> Contribution boundary, edge metrics, field failures, and optimization path</span>
+  </div>
+
   <div class="project-summary-grid">
     <div class="project-panel">
       <h3>Problem</h3>
@@ -67,6 +72,11 @@ excerpt: "Project evidence, experimental results, and contribution boundaries ac
       <p>This was a team system. I contributed the vision implementation, optimization, and debugging described above; I do not present full-robot control, path planning, or team awards as individual work.</p>
     </div>
   </div>
+
+  <div class="project-next-question">
+    <strong>Next research question</strong>
+    <p>Under low-light and motion domain shifts, can exposure, detector confidence, tracking error, and end-to-end latency become intervention variables in a unified replay protocol for locating the dominant cause of missed shots?</p>
+  </div>
 </section>
 
 <section class="project-case" id="ralu">
@@ -77,6 +87,11 @@ excerpt: "Project evidence, experimental results, and contribution boundaries ac
     </div>
     <span class="project-role">Experiment implementation, evaluation, analysis</span>
   </header>
+
+  <div class="artifact-status" aria-label="Project evidence status">
+    <span><strong>Public artifact</strong> Experiment code is not published on this page</span>
+    <span><strong>Evidence shown</strong> Paired metrics, runtime conclusion, and an explicitly retained negative result</span>
+  </div>
 
   <div class="project-summary-grid">
     <div class="project-panel">
@@ -89,7 +104,8 @@ excerpt: "Project evidence, experimental results, and contribution boundaries ac
     </div>
   </div>
 
-  <div class="evidence-table-wrap">
+  <p class="table-scroll-hint">Scroll horizontally to view the complete table.</p>
+  <div class="evidence-table-wrap" role="region" aria-label="RALU controlled experiment results" tabindex="0">
     <table class="evidence-table">
       <thead><tr><th>Setting</th><th>FID ↓</th><th>CLIP-IQA ↑</th><th>Efficiency conclusion</th></tr></thead>
       <tbody>
@@ -108,6 +124,11 @@ excerpt: "Project evidence, experimental results, and contribution boundaries ac
     <strong>Contribution boundary</strong>
     <p>I did not originate the core RALU method. My contribution was experimental implementation, evaluation, ablation, and analysis of the failed speed-quality hypothesis.</p>
   </div>
+
+  <div class="project-next-question">
+    <strong>Next research question</strong>
+    <p>Can high-frequency grid artifacts be reduced without a full VAE decode-encode round trip, comparing frequency constraints, local re-projection, and original RALU under the same latency budget?</p>
+  </div>
 </section>
 
 <section class="project-case" id="fashionam">
@@ -118,6 +139,11 @@ excerpt: "Project evidence, experimental results, and contribution boundaries ac
     </div>
     <span class="project-role">Co-design and implementation, focused training/evaluation</span>
   </header>
+
+  <div class="artifact-status" aria-label="Project evidence status">
+    <span><strong>Public artifact</strong> Team research code is not published on this page</span>
+    <span><strong>Evidence shown</strong> My reproduced baseline and project-level metrics are labeled separately</span>
+  </div>
 
   <div class="project-summary-grid">
     <div class="project-panel">
@@ -136,7 +162,8 @@ excerpt: "Project evidence, experimental results, and contribution boundaries ac
     <div class="metric-card"><strong>7</strong><span>Unified task types</span></div>
   </div>
 
-  <div class="evidence-table-wrap">
+  <p class="table-scroll-hint">Scroll horizontally to view the complete table.</p>
+  <div class="evidence-table-wrap" role="region" aria-label="FashionAM evaluation results" tabindex="0">
     <table class="evidence-table">
       <thead><tr><th>Result owner</th><th>Setting</th><th>Avg R@5</th><th>Avg R@8 / comparison</th></tr></thead>
       <tbody>
@@ -150,6 +177,11 @@ excerpt: "Project evidence, experimental results, and contribution boundaries ac
   <div class="project-note project-note--inline">
     <strong>Contribution boundary</strong>
     <p>Dataset construction was mainly handled by a senior student and another teammate. Dataset scale and final FashionAM metrics are project-level results; the Open-Flamingo baseline training and evaluation are my direct work.</p>
+  </div>
+
+  <div class="project-next-question">
+    <strong>Next research question</strong>
+    <p>When intent switches and distracting history coexist, does full semantic history provide a causal benefit over currently active constraints? The test should use dialogues as statistical units and gallery-conditioned hard negatives.</p>
   </div>
 </section>
 

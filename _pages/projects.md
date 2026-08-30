@@ -28,6 +28,11 @@ excerpt: "机器人实机视觉, 多模态检索, 扩散模型伪影分析与边
     <span class="project-role">视觉组组员, 后任组长</span>
   </header>
 
+  <div class="artifact-status" aria-label="项目证据状态">
+    <span><strong>公开产物</strong> 团队代码未在本页公开</span>
+    <span><strong>页面证据</strong> 职责边界, 端侧指标, 现场失效与优化链路</span>
+  </div>
+
   <div class="project-summary-grid">
     <div class="project-panel">
       <h3>问题</h3>
@@ -67,6 +72,11 @@ excerpt: "机器人实机视觉, 多模态检索, 扩散模型伪影分析与边
       <p>这是团队工程. 我负责视觉链路中的上述实现, 优化与调试, 不把整车控制, 路径规划或团队奖项表述为个人成果.</p>
     </div>
   </div>
+
+  <div class="project-next-question">
+    <strong>下一步研究问题</strong>
+    <p>在低照度和运动域偏移下, 能否把相机曝光, 检测置信度, 跟踪误差与端到端延迟拆成可干预变量, 用统一回放协议定位击打失败的主因?</p>
+  </div>
 </section>
 
 <section class="project-case" id="ralu">
@@ -77,6 +87,11 @@ excerpt: "机器人实机视觉, 多模态检索, 扩散模型伪影分析与边
     </div>
     <span class="project-role">实验实现, 评估与分析</span>
   </header>
+
+  <div class="artifact-status" aria-label="项目证据状态">
+    <span><strong>公开产物</strong> 实验代码未在本页公开</span>
+    <span><strong>页面证据</strong> 配对指标, 运行时结论, 未被隐藏的负结果</span>
+  </div>
 
   <div class="project-summary-grid">
     <div class="project-panel">
@@ -89,7 +104,8 @@ excerpt: "机器人实机视觉, 多模态检索, 扩散模型伪影分析与边
     </div>
   </div>
 
-  <div class="evidence-table-wrap">
+  <p class="table-scroll-hint">表格可横向滚动查看完整指标.</p>
+  <div class="evidence-table-wrap" role="region" aria-label="RALU 对照实验结果" tabindex="0">
     <table class="evidence-table">
       <thead><tr><th>设置</th><th>FID ↓</th><th>CLIP-IQA ↑</th><th>效率结论</th></tr></thead>
       <tbody>
@@ -108,6 +124,11 @@ excerpt: "机器人实机视觉, 多模态检索, 扩散模型伪影分析与边
     <strong>贡献边界</strong>
     <p>RALU 的核心方法思想不属于我的个人提出. 我的贡献是实验实现, 评价, 消融与失败原因分析.</p>
   </div>
+
+  <div class="project-next-question">
+    <strong>下一步研究问题</strong>
+    <p>能否在不执行完整 VAE decode-encode 往返的前提下抑制高频网格伪影, 并在相同延迟预算下比较频域约束, 局部重投影与原始 RALU?</p>
+  </div>
 </section>
 
 <section class="project-case" id="fashionam">
@@ -118,6 +139,11 @@ excerpt: "机器人实机视觉, 多模态检索, 扩散模型伪影分析与边
     </div>
     <span class="project-role">共同设计与实现, 专项训练评估</span>
   </header>
+
+  <div class="artifact-status" aria-label="项目证据状态">
+    <span><strong>公开产物</strong> 团队研究代码未在本页公开</span>
+    <span><strong>页面证据</strong> 本人复现基线与项目整体指标分别标注</span>
+  </div>
 
   <div class="project-summary-grid">
     <div class="project-panel">
@@ -136,7 +162,8 @@ excerpt: "机器人实机视觉, 多模态检索, 扩散模型伪影分析与边
     <div class="metric-card"><strong>7</strong><span>统一评估任务类型</span></div>
   </div>
 
-  <div class="evidence-table-wrap">
+  <p class="table-scroll-hint">表格可横向滚动查看完整指标.</p>
+  <div class="evidence-table-wrap" role="region" aria-label="FashionAM 评估结果" tabindex="0">
     <table class="evidence-table">
       <thead><tr><th>结果归属</th><th>设置</th><th>Avg R@5</th><th>Avg R@8 / 对比</th></tr></thead>
       <tbody>
@@ -150,6 +177,11 @@ excerpt: "机器人实机视觉, 多模态检索, 扩散模型伪影分析与边
   <div class="project-note project-note--inline">
     <strong>贡献边界</strong>
     <p>数据集构建主要由学长和另一位队友承担. 页面中的数据规模与 FashionAM 最终指标属于项目整体结果, Open-Flamingo 基线训练评估属于我的直接工作.</p>
+  </div>
+
+  <div class="project-next-question">
+    <strong>下一步研究问题</strong>
+    <p>在意图切换与干扰历史同时存在时, 完整语义历史是否比当前有效约束带来因果增益? 需要以对话为统计单位, 配合图库条件化的困难负例检验.</p>
   </div>
 </section>
 

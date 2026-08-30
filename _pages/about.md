@@ -31,6 +31,30 @@ excerpt: "南方科技大学计算机科学与技术本科生, 关注真实世�
   <div class="evidence-stat"><strong>0.0092 → 0.0308</strong><span>LLaVA 连接器 CIDEr</span></div>
 </div>
 
+<section class="reviewer-snapshot" aria-labelledby="reviewer-snapshot-title">
+  <div class="reviewer-snapshot__heading">
+    <span>For reviewers</span>
+    <h2 id="reviewer-snapshot-title">30 秒评审速览</h2>
+  </div>
+  <div class="reviewer-snapshot__grid">
+    <div>
+      <span class="profile-period">已验证能力</span>
+      <strong>视觉部署, 多模态评测, 失效定位</strong>
+      <p>覆盖模型实现, 受控实验, 端侧优化和真实系统调试, 但不把控制, 规划或团队成果包装为个人贡献.</p>
+    </div>
+    <div>
+      <span class="profile-period">工作方法</span>
+      <strong>先拆变量, 再解释结果</strong>
+      <p>关注基线, 对照, 消融, 运行时和失败案例, 同时报告质量改善与系统代价.</p>
+    </div>
+    <div>
+      <span class="profile-period">硕士阶段期待</span>
+      <strong>长期课题, 稳定指导, 实习连接</strong>
+      <p>目标是 2-3 年的研究型培养, 以论文或长期项目积累可复现, 可部署的系统证据.</p>
+    </div>
+  </div>
+</section>
+
 ## 我关注的问题
 
 <div class="portfolio-grid portfolio-grid--three">

@@ -31,6 +31,30 @@ excerpt: "SUSTech Computer Science undergraduate working on reliable vision, mul
   <div class="evidence-stat"><strong>0.0092 → 0.0308</strong><span>LLaVA connector CIDEr</span></div>
 </div>
 
+<section class="reviewer-snapshot" aria-labelledby="reviewer-snapshot-title">
+  <div class="reviewer-snapshot__heading">
+    <span>For reviewers</span>
+    <h2 id="reviewer-snapshot-title">A 30-second profile</h2>
+  </div>
+  <div class="reviewer-snapshot__grid">
+    <div>
+      <span class="profile-period">Demonstrated strengths</span>
+      <strong>Vision deployment, multimodal evaluation, failure diagnosis</strong>
+      <p>My work spans model implementation, controlled experiments, edge optimization, and real-system debugging. I do not present control, planning, or team-wide outcomes as individual contributions.</p>
+    </div>
+    <div>
+      <span class="profile-period">How I work</span>
+      <strong>Isolate variables, then explain results</strong>
+      <p>I emphasize baselines, controls, ablations, runtime, and failure cases, reporting system cost alongside quality gains.</p>
+    </div>
+    <div>
+      <span class="profile-period">What I seek in graduate study</span>
+      <strong>Long-term research, regular supervision, internship access</strong>
+      <p>I am looking for a two-to-three-year research-oriented program where a thesis or sustained project can produce reproducible, deployable evidence.</p>
+    </div>
+  </div>
+</section>
+
 ## Questions I care about
 
 <div class="portfolio-grid portfolio-grid--three">
